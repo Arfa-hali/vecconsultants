@@ -1,0 +1,12 @@
+VEC CONSULTANTS WEBSITE - UPLOAD PACKAGE
+=========================================
+Upload EVERYTHING in this folder (including the "assets" folder) to your GitHub repository.
+
+SETTINGS ALREADY INSIDE:
+ - Website address:  https://thevecconsultants.com
+ - Contact email:    info@thevecconsultants.com
+ - Booking form:     delivers through Web3Forms (key already in assets/config.js)
+
+AFTER UPLOADING:
+ 1. Open the live Book a Free Consultation page and send yourself one test request.
+ 2. Check it arrives in the inbox registered with Web3Forms for this key.
