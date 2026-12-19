@@ -1,0 +1,24 @@
+VEC CONSULTANTS WEBSITE - UPLOAD PACKAGE
+=========================================
+Upload EVERYTHING in this folder (including the "assets" folder) to your GitHub repository.
+
+SETTINGS ALREADY INSIDE:
+ - Website address:  https://thevecconsultants.com
+ - Contact email:    info@thevecconsultants.com
+ - Booking form:     delivers through Web3Forms (key already in assets/config.js)
+
+AFTER UPLOADING:
+ 1. Open the live Book a Free Consultation page and send yourself one test request.
+ 2. Check it arrives in the inbox registered with Web3Forms for this key.
+
+BOOKING FORM FIELDS
+ - Name, email, phone, country, city, services, destination, stage, contact method, date, time window, notes.
+ - Country and city are required and are included in the email and in the WhatsApp / email fallback message.
+ - Field names and ids are used by assets/site.js. Do not rename them.
+
+FONTS
+ - Loaded from Google Fonts: Fraunces (main headings), Cormorant Garamond (subheadings), Instrument Sans (body), IBM Plex Mono (labels, buttons).
+ - To host them yourself, download the font files, add @font-face rules to assets/style.css and remove the Google Fonts link from each page.
+
+STYLES
+ - assets/style.css is organised by component (header, hero, services, booking form, footer, and so on).
